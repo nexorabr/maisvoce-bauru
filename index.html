@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Mais Você Padaria e Confeitaria · Bauru</title>
+<meta name="description" content="Pães, bolos e doces em Bauru. Veja a vitrine e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--forno:#2a1408;--forno2:#1b0c04;--lar:#e8721c;--lar2:#a4440a;--ouro:#e3a92f;--creme:#fff3e0;--areia:#f6dfbc;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,sans-serif;font-size:17px;line-height:1.55;color:var(--forno);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.05}
+a{color:inherit}
+.wrap{padding:clamp(56px,9vw,110px) var(--m);max-width:1280px;margin:0 auto}
+.friso{height:22px;background:var(--lar);border-top:3px solid #fff;border-bottom:3px solid #fff;position:relative}
+.friso::after{content:"";position:absolute;left:0;right:0;top:50%;height:3px;background:#fff;transform:translateY(-50%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:700 1rem Figtree,sans-serif;text-decoration:none;border:3px solid var(--forno);background:var(--ouro);color:var(--forno);box-shadow:5px 5px 0 var(--forno);border-radius:6px}
+.btn.lar{background:var(--lar);color:#fff;border-color:#fff;box-shadow:5px 5px 0 var(--forno2)}
+.rot{font:700 .82rem Figtree;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+/* topo */
+.topo{background:var(--forno);color:var(--creme)}
+.topo .ft{aspect-ratio:16/10;overflow:hidden}
+.topo .ft img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 56px}
+.topo .rot{color:var(--ouro)}
+.topo h1{font-size:clamp(2.6rem,11.5vw,5.4rem);color:#fff}
+.topo h1 em{font-style:normal;color:var(--ouro)}
+.topo p.l{margin:20px 0 28px;max-width:34ch;font-size:1.12rem;color:#f4dcc0}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px}
+.topo .sec{color:var(--creme);border-color:var(--creme);background:transparent;box-shadow:none}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(88vh,760px)}.topo .tx{order:0;align-self:center;padding:64px var(--m)}.topo .ft{order:1;aspect-ratio:auto}}
+/* nota */
+.nota{background:var(--ouro);color:var(--forno);padding:22px var(--m);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.nota b{font:2.4rem 'Alfa Slab One';line-height:1}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(2rem,8vw,3.4rem);margin-bottom:12px}
+.vit .sub{max-width:46ch;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--forno);box-shadow:6px 6px 0 var(--lar);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cp img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:1.25rem}.cb p{font-size:.95rem;flex:1}
+.peca{display:flex;align-items:center;justify-content:center;min-height:48px;font-weight:700;font-size:.92rem;text-decoration:none;background:var(--lar);color:#fff;border-radius:6px;padding:0 10px;text-align:center}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+.card:last-child:nth-child(odd) .cp img{aspect-ratio:16/9}
+@media(min-width:900px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:last-child:nth-child(odd){grid-column:span 3}.cards .card:nth-child(4) .cp img,.cards .card:nth-child(5) .cp img{aspect-ratio:16/10}}
+/* casa */
+.casa{background:var(--lar2);color:var(--creme)}
+.casa .in{display:grid;gap:32px}
+.casa .pic img{width:100%;border:4px solid #fff;border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.casa .rot{color:#ffe2b3}
+.casa p.fr{font:clamp(1.5rem,6vw,2.3rem)/1.25 'Alfa Slab One';margin:8px 0 18px}
+.casa p.pq{max-width:46ch}
+@media(min-width:900px){.casa .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.g img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;border:3px solid var(--forno);border-radius:6px}
+.g0,.g5{grid-column:1/-1}.g0 img,.g5 img{aspect-ratio:16/10}
+@media(min-width:900px){.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g5{grid-column:span 2}.g0 img,.g5 img{aspect-ratio:2/1}}
+/* depoimentos */
+.dep{background:var(--forno);color:var(--creme)}
+.dep .rot{color:var(--ouro)}
+.dep .lst{display:grid;gap:18px;margin-top:28px}
+.dp{background:var(--forno2);border:2px solid var(--ouro);border-radius:8px;padding:24px}
+.dp blockquote{font-size:1.08rem;margin-bottom:14px}
+.dp blockquote::before{content:"★★★★★";display:block;color:var(--ouro);letter-spacing:.2em;margin-bottom:10px}
+.dp figcaption{font-weight:700;color:var(--ouro)}
+@media(min-width:900px){.dep .lst{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--ouro)}
+.ped form{background:#fff;border:3px solid var(--forno);box-shadow:8px 8px 0 var(--forno);border-radius:10px;padding:clamp(20px,4vw,40px);max-width:760px;margin-top:24px}
+.ped fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.ped legend{font-weight:700;margin-bottom:12px}
+.ped label:has(input[type=checkbox]){border:2px solid var(--forno);border-radius:50px;padding:10px 18px;background:var(--creme);display:inline-flex;align-items:center}
+.ped label:has(input[type=checkbox]:checked){background:var(--lar);color:#fff;border-color:var(--forno)}
+.ped label:has(:focus-visible){outline:3px solid var(--forno);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--forno);border-radius:6px;padding:0 14px;margin:8px 0 18px;font-family:inherit;background:#fff}
+.ped [data-msg]{background:var(--creme);border-left:6px solid var(--lar);padding:14px 16px;margin-bottom:20px;font-size:.98rem}
+.ped .btn{width:100%;background:var(--lar);color:#fff;border-color:var(--forno)}
+/* duvidas */
+.duv .lst{max-width:820px;margin-top:24px;border-top:3px solid var(--forno)}
+details{border-bottom:3px solid var(--forno);padding:4px 0}
+summary{font-weight:700;font-size:1.1rem}
+details p{padding:0 0 18px;max-width:60ch}
+/* horario */
+.hor{background:var(--lar);color:#fff}
+.hor .in{display:grid;gap:32px}
+.hor table{width:100%;border-collapse:collapse;font-size:1.05rem}
+.hor td{padding:11px 0;border-bottom:2px solid rgba(255,255,255,.45)}.hor td:last-child{text-align:right;font-weight:700}
+.hor .end{font-size:1.15rem;margin:10px 0 22px}
+.hor .btn{background:var(--forno);color:#fff;border-color:#fff;box-shadow:5px 5px 0 var(--forno2)}
+@media(min-width:900px){.hor .in{grid-template-columns:1fr 1fr}}
+footer{background:var(--forno2);color:#e8cfae;padding:36px var(--m) 120px;text-align:center;font-size:.92rem}
+footer b{font:1.3rem 'Alfa Slab One';color:var(--ouro);display:block;margin-bottom:6px;font-weight:400}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;background:var(--lar);color:#fff;border-color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@media(min-width:900px){.fixo{left:auto;width:300px}}
+</style></head><body>
+<header class="topo">
+ <div class="tx">
+  <p class="rot" data-abre="0">Bauru · Jardim Jaraguá</p>
+  <h1 data-abre="1">Pães, bolos <em>e doces</em></h1>
+  <p class="l" data-abre="2">Padaria e confeitaria Mais Você. Veja o que tem na vitrine e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn sec" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+ <div class="ft"><img src="img/f-rosquinhas.jpg" alt="Rosquinhas douradas sobre uma tábua de madeira" width="1400" height="788"></div>
+</header>
+<div class="friso" aria-hidden="true"></div>
+<div class="nota"><b>4,7</b><span>nota no Google · 320 avaliações</span></div>
+<section class="vit" id="vitrine"><div class="wrap">
+ <p class="rot">A vitrine</p><h2>O que tem hoje</h2>
+ <p class="sub">Toque em um item e já chame a gente no WhatsApp. Os valores e o que está disponível a gente passa na conversa.</p>
+ <div class="cards"><article class="card" data-entra="sobe"><div class="cp"><img src="img/rosquinhas.jpg" alt="Rosquinhas" loading="lazy" width="1000" height="800"></div><div class="cb"><h3>Rosquinhas</h3><p>Rosquinhas douradas na vitrine, em embalagens individuais.</p><a data-btn class="peca" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20as%20rosquinhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cp"><img src="img/docinhos.jpg" alt="Docinhos de chocolate" loading="lazy" width="1000" height="800"></div><div class="cb"><h3>Docinhos de chocolate</h3><p>Docinhos de chocolate com granulado, em forminhas, na vitrine.</p><a data-btn class="peca" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20os%20docinhos%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cp"><img src="img/panetones2.jpg" alt="Panetones" loading="lazy" width="1000" height="800"></div><div class="cb"><h3>Panetones</h3><p>Panetones em saquinhos transparentes, com etiqueta, na prateleira.</p><a data-btn class="peca" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20os%20panetones.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cp"><img src="img/f-muffins.jpg" alt="Muffins" loading="lazy" width="1000" height="800"></div><div class="cb"><h3>Muffins</h3><p>Muffins com gotas de chocolate.</p><a data-btn class="peca" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20os%20muffins.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="cp"><img src="img/embalados2.jpg" alt="Embalados em saquinho" loading="lazy" width="1000" height="800"></div><div class="cb"><h3>Embalados em saquinho</h3><p>Bolinhos com gotas de chocolate, embalados em saquinho transparente.</p><a data-btn class="peca" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20perguntar%20sobre%20os%20bolinhos%20embalados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+<section class="casa"><div class="wrap"><div class="in">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada laranja da Mais Você Padaria e Confeitaria" width="960" height="720" loading="lazy"></div></div>
+ <div><p class="rot">A casa</p><h2>Fachada laranja, letreiro de pães</h2>
+ <p class="fr" data-palavras>Pães, bolos e doces, do jeito que está escrito na porta.</p>
+ <p class="pq">A Mais Você fica na Rua Professor Ayrton Busch, 1230, no Jardim Jaraguá, em Bauru.</p></div>
+</div></div></section>
+<section class="gal"><div class="wrap">
+ <p class="rot">Por dentro e por fora</p><h2>Um pouco da casa</h2>
+ <div class="gr"><div class="g g0"><img src="img/vitrine.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div><div class="g g1"><img src="img/f-panetone.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div><div class="g g2"><img src="img/muffins2.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div><div class="g g3"><img src="img/panetones.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div><div class="g g4"><img src="img/embalados.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div><div class="g g5"><img src="img/esquina.jpg" alt="Mais Você Padaria e Confeitaria" loading="lazy" width="900" height="900"></div></div>
+</div></section>
+<section class="dep"><div class="wrap">
+ <p class="rot">Quem passou por aqui</p><h2>Quem deu 5 estrelas</h2>
+ <div class="lst"><figure class="dp"><blockquote>Tudo que é servido nessa padaria é maravilhoso. O atendimento é excelente e o ambiente além de ser agradável está sempre limpo.</blockquote><figcaption>Luciele S. · no Google</figcaption></figure><figure class="dp"><blockquote>O pão dessa padaria é simplesmente o melhor! E o atendimento das funcionárias impecável, super educadas.</blockquote><figcaption>Isabella L. · no Google</figcaption></figure><figure class="dp"><blockquote>Ambiente limpo, atendimento prestado de primeira, com sorrisos e simpatia. Uma delícia a rosca doce confeccionada por eles. Vale a pena experimentar. Tudo estava com muito boa apresentação e pareciam muito gostosos</blockquote><figcaption>Maria A. · no Google</figcaption></figure><figure class="dp"><blockquote>Perfeita em tudo!!!! Super indico!</blockquote><figcaption>Wanessa V. · no Google</figcaption></figure></div>
+</div></section>
+<section class="ped" id="pedido"><div class="wrap">
+ <p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <p>Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+ <form data-pedido="5514996905377" data-oi="Oi, Mais Você! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="rosquinhas" checked>rosquinhas</label><label><input type="checkbox" value="docinhos de chocolate">docinhos de chocolate</label><label><input type="checkbox" value="panetones">panetones</label><label><input type="checkbox" value="muffins">muffins</label><label><input type="checkbox" value="bolinhos embalados">bolinhos embalados</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Mais Você! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5514996905377" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+<section class="duv"><div class="wrap">
+ <p class="rot">Dúvidas</p><h2>Antes de chamar</h2>
+ <div class="lst">
+  <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site, ou toque em Pedir no WhatsApp em qualquer item da vitrine. A mensagem já vai pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+  <details><summary>Que horas abre?</summary><p>De segunda a sábado, das 6h às 19h. Domingo, das 6h ao meio-dia.</p></details>
+  <details><summary>Dá para ir aí?</summary><p>Dá sim. A casa fica na Rua Professor Ayrton Busch, 1230, Jardim Jaraguá, Bauru.</p></details>
+ </div>
+</div></section>
+<section class="hor"><div class="wrap"><div class="in">
+ <div><p class="rot">Horário e endereço</p><h2>Venha buscar</h2>
+ <p class="end">R. Prof. Ayrton Busch, 1230<br>Jardim Jaraguá, Bauru - SP<br>CEP 17066-590</p>
+ <a data-btn class="btn" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site.%20Posso%20ir%20a%C3%AD%20hoje%3F" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <table><tr><td>Segunda a sexta</td><td>6h às 19h</td></tr><tr><td>Sábado</td><td>6h às 19h</td></tr><tr><td>Domingo</td><td>6h ao meio-dia</td></tr></table>
+</div></div></section>
+<footer><b>Mais Você</b>Padaria e Confeitaria · Bauru - SP · (14) 99690-5377</footer>
+<div class="fixo" id="fx"><a data-btn class="btn" href="https://wa.me/5514996905377?text=Oi%2C%20Mais%20Voc%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
